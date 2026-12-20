@@ -1,4 +1,4 @@
-Warhammer 40,000 9th Edition
+Battlemace 42,000,000 9th Edition
 ============================
 
 [![GitHub release](https://img.shields.io/github/release/BSData/wh40k.svg?style=flat-square)](https://github.com/BSData/wh40k/releases/latest)
@@ -13,10 +13,7 @@ Warhammer 40,000 9th Edition
 ## Important ##
 [Important]: #important
 
-__The Battlescribe data editor can cause problems when merging updates. Because of this, and also to avoid duplicated effort where multiple people are working on the same files, please join us on Discord before you commit changes to the files.__
-
-
-__Previous editions__: _However we don't support older editions actively, the files are available from [8th Edition repo](https://github.com/BSData/wh40k-8th-edition) - also there you can find archived files for 8th, 7th, and 6th edition for BattleScribe v1.15. **You also should upgrade your Windows XP to 10.**_
+I don't know what I am doing. I just want to play 9th edition. If something is wrong I probably the last person able to fix it.
 
 #### Contents ####
 [Contents]: #contents
@@ -37,7 +34,7 @@ __Previous editions__: _However we don't support older editions actively, the fi
 
 * __What's this?__
 
-  _BSData organisation created this project. It's a GitHub repository of datafiles. Maintained by the community, in no way endorsed by BattleScribe. If you want to develop - cool! We need you! Take a look at [Getting Started wiki][]_
+  _BSData organisation created this project. It's a GitHub repository of datafiles. Maintained by the community, in no way endorsed by anyone, I am merely one fool who likes a nearly decade old wargame. If you want to develop - cool! We need you! Take a look at [Getting Started wiki][]_
 
 * __Okay, nice project. Is it actually working?__ _I just want those files..._
  
